@@ -1,11 +1,6 @@
 name: Size limit
 
-on:
-  push:
-    branches:
-      - main
-  pull_request:
-  workflow_dispatch:
+on: push
 
 env:
   FORCE_COLOR: 2
@@ -16,7 +11,7 @@ permissions:
 
 jobs:
   size-limit:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     steps:
       - name: Clone repository
